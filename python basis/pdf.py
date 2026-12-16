@@ -11,7 +11,7 @@
 #   page = reader.pages[0]
 #   print(page.extract_text())
 
-
+# writing code
 ##--Writing mode
 
 from pypdf import PdfReader, PdfWriter
