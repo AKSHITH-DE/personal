@@ -10,8 +10,7 @@
 #   # Extract text from the first page (index 0)
 #   page = reader.pages[0]
 #   print(page.extract_text())
-
-# writing code
+# added
 ##--Writing mode
 
 from pypdf import PdfReader, PdfWriter
